@@ -31,6 +31,9 @@ Welcome to the loplat sdk  wiki!
    **3. SDK 1.8.6부터 lat_est, lng_est 항목은 삭제 되었습니다.**
 
 * 장소 인식 결과 (Place)
+	 * accuracy > threshold: 현재 위치 내에 있는 경우  
+	 * 그 외에 경우: 현재 위치 근처에 있는 경우  
+
 
 | Parameter | Data Type|Response Class | Description |
 |-------|-----|------|-----|
@@ -46,9 +49,6 @@ Welcome to the loplat sdk  wiki!
 | ~~lat_est~~ | ~~double~~| ~~PlengiResponse.Place~~ | ~~장소 위도 (추정)~~ |
 | ~~lng_est~~ | ~~double~~| ~~PlengiResponse.Place~~ | ~~장소 경도 (추정)~~ |
 | client_code | String| PlengiResponse.Place | Client code |
-
-	* accuracy > threshold: 현재 위치 내에 있는 경우  
-	* 그 외에 경우: 현재 위치 근처에 있는 경우  
 
 
 * 상권 정보 결과 (Area)
@@ -82,7 +82,7 @@ Welcome to the loplat sdk  wiki!
 |------------|----------|-------|
 |ERROR_CLOUD_ACCESS|PlengiResponse.Result| - |
 
-	* Error Message
+* Error Message
 
 |Value|Parameter|Data Type|Description| 
 |----|----|----|-----|
