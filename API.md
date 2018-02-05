@@ -53,13 +53,13 @@ Welcome to the loplat sdk  wiki!
 
 * 상권 정보 결과 (Area)
 
- |Parameter|Data Type|Response Class|Description|
- |------|-------|-------|-------|
- | id | long | PlengiResponse.Area | 상권 ID |
- | name | String | PlengiResponse.Area | 상권 지역명 |
- | tag | String | PlengiResponse.Area | 상권 위치 [도, 시 단위 ex) 서울, 경기도, 인천] |
- | lat | double | PlengiResponse.Area | 위도|
- | lng | double | PlengiResponse.Area | 경도|
+|Parameter|Data Type|Response Class|Description|
+|------|-------|-------|-------|
+| id | long | PlengiResponse.Area | 상권 ID |
+| name | String | PlengiResponse.Area | 상권 지역명 |
+| tag | String | PlengiResponse.Area | 상권 위치 [도, 시 단위 ex) 서울, 경기도, 인천] |
+| lat | double | PlengiResponse.Area | 위도|
+| lng | double | PlengiResponse.Area | 경도|
 
   * 위도 및 경도는 아래의 조건으로 결과가 전달됩니다.
      1. 장소 인식 결과값이 있다면 -> 인식된 장소 위도/ 경도
