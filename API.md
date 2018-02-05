@@ -94,7 +94,7 @@ Welcome to the loplat sdk  wiki!
 ```java
 	public class LoplatPlengiListener implements PlengiListener {
 
-    @Override
+	@Override
 	public void listen(PlengiResponse response) {
 		System.out.println("LoplatPlengiListener: " + response.type);
 
