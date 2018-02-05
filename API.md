@@ -211,7 +211,7 @@ Welcome to the loplat sdk  wiki!
 				if( currentPlace != null ) {
 					tv_activity.setText("Current Place -> "+currentPlace.name+", "+currentPlace.tags);
 				}
-                break;
+				break;
         }
     }
 
