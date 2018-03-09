@@ -14,7 +14,7 @@
 	|:--|--|
 	| Queries per day | 8,640,000 |
 	| Queries per 100 seconds per user | 1000|
-- **하루 한도 사용량이 초과하더라도 Adavanced Tracker 동작에는 지장이 없음. 다만, 인식률이 떨어 질 수 있음**
+- **하루 한도 사용량이 초과하더라도 Adavanced Tracker 동작에는 지장이 없음 (사용량 초과시 Tracker 모드와 동일하게 동작)**
 - Awareness API를 사용하려면 **API key 등록**이 필요함
 - 참고: [Google Awareness API](https://developers.google.com/awareness/)
 
