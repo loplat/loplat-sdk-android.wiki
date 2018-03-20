@@ -180,16 +180,18 @@ Welcome to the loplat sdk  wiki!
 
 | Parameter | Data Type|Response Class | Description |
 |-------|-----|------|-----|
-| placeid | long| PlengiResponse.Place | 장소 id |
+| loplatid |long| PlengiResponse.Place | 장소 id |
 | name |String| PlengiResponse.Place | 장소 이름 |
-| tags | String| PlengiResponse.Place | 장소와 관련되 태그 |
+| tags | String| PlengiResponse.Place | 장소와 관련된 태그 |
 | lat | double| PlengiResponse.Place | 장소 위도 |
 | lng | double| PlengiResponse.Place | 장소 경도 |
 | floor | int| PlengiResponse.Place | 장소 층 정보 |
 | category | String| PlengiResponse.Place | 장소 유형 |
 | accuracy |  float| PlengiResponse.Place | 장소 인식 정확도 |
+| threshold | float| PlengiResponse.Place | 장소 인식 허용치 |
+| ~~lat_est~~ | ~~double~~| ~~PlengiResponse.Place~~ | ~~장소 위도 (추정)~~ |
+| ~~lng_est~~ | ~~double~~| ~~PlengiResponse.Place~~ | ~~장소 경도 (추정)~~ |
 | client_code | String| PlengiResponse.Place | Client code |
-| loplatid |double| PlengiResponse.Place | (loplat server에 저장 된) 장소 id |
 
 ### Sample Code
 
